@@ -1,0 +1,1358 @@
+/* ===== From rikardo.css ===== */
+/* Navbar */
+.custom-navbar {
+  background: linear-gradient(150deg, #0d6efd, #0056b3); /* gradasi biru */
+  padding: 30px 0;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek saat scroll */
+.custom-navbar.scrolled {
+  background: #0d6efd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Link style */
+.navbar .nav-link {
+  color: #f8f9fa !important;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Efek hover underline halus */
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #fff;
+  transition: width 0.3s;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar .nav-link.active::after {
+  width: 100%;
+}
+
+/* Tombol “Kontak” */
+.navbar .btn {
+  font-size: 15px;
+  border: none;
+  transition: 0.3s;
+}
+
+.navbar .btn:hover {
+  background-color: #ffffffcc;
+}
+
+/* Spasi antar menu */
+.navbar-nav {
+  gap: 15px;
+}
+
+/* Tambahan: efek saat scroll */
+body {
+  padding-top: 80px; /* biar konten tidak ketimpa navbar */
+}
+/* Navbar */
+
+/* ---------------------------------------------------------------------------------------------------------------------------- */
+
+/* Benner */
+.hero-section {
+  background-image: url("img/benner.jpg");
+  background-size: cover; /* gambar memenuhi area */
+  background-position: center; /* posisi gambar di tengah */
+  background-repeat: no-repeat; /* tidak diulang */
+  color: white; /* warna teks di atas gambar */
+  text-align: center;
+  padding: 100px 20px; /* jarak atas bawah agar proporsional */
+  position: relative;
+  margin-top: 10px;
+}
+
+/* opsional: lapisan gelap agar teks lebih jelas */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* efek transparan gelap */
+  z-index: 0;
+}
+
+.hero-section h1,
+.hero-section p {
+  position: relative;
+  z-index: 1; /* teks muncul di atas lapisan gelap */
+}
+
+.hero-section h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.hero-section p {
+  font-size: 18px;
+}
+/* Benner */
+
+/* ---------------------------------------------------------------------------------------------------------------------------- */
+
+/* Anggota */
+.anggota {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.team-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.member {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  transition: transform 0.2s ease;
+}
+
+.member:hover {
+  transform: scale(1.05);
+}
+
+.member img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.member p {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+/* baris kedua hanya 2 orang, jadi diatur manual */
+.row2 {
+  grid-column: span 3;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.row2 .member {
+  width: 30%;
+}
+
+img {
+  width: 150px;
+  height: 300px;
+}
+
+/* SECTION ANGGOTA DENGAN BACKGROUND */
+.anggota-section {
+  background-image: url("img/background-anggotajpg.jpg"); /* ganti dengan gambar background kamu */
+  background-size: cover; /* agar gambar memenuhi area */
+  background-position: center; /* posisi tengah */
+  background-repeat: no-repeat; /* tidak diulang */
+  position: relative;
+  padding: 5px 0; /* jarak atas bawah */
+}
+
+/* Lapisan gelap agar teks lebih jelas di atas gambar */
+.anggota-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* efek gelap transparan */
+  z-index: 0;
+}
+
+/* Pastikan isi tampil di depan lapisan gelap */
+.anggota-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.anggota-section h2 {
+  color: white; /* warna teks di atas background */
+}
+
+.team-section {
+  max-width: 1100px;
+}
+
+.team-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.team-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.team-card:hover img {
+  transform: scale(1.1);
+}
+
+.team-card .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  padding: 15px 10px;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: all 0.4s ease;
+  text-align: center;
+}
+
+.team-card:hover .overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.team-card h5 {
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.team-card p {
+  font-size: 0.9rem;
+  color: #cfe2ff;
+}
+
+/* Anggota */
+
+/* ---------------------------------------------------------------------------------------------------------------------------- */
+
+/* =======================
+   BAGIAN TENTANG CRASHTIX
+======================= */
+.about-section {
+  background-image: url("img/background\ tentang.jpg"); /* sesuaikan path gambar kamu */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: black;
+  text-align: center;
+  padding: 150px 20px;
+  position: relative;
+}
+
+/* efek gelap di belakang teks agar tetap terbaca */
+.about-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  z-index: 0;
+}
+
+.about-section h1,
+.about-section p {
+  position: relative;
+  z-index: 1;
+}
+
+.about-section h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* =======================
+   VISI & MISI (opsional bagian bawah)
+======================= */
+.visi-misi {
+  background: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.visi-misi h2 {
+  color: #0d6efd;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.visi-misi .card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.visi-misi .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.visi-misi h4 {
+  color: #0d6efd;
+  margin-bottom: 10px;
+}
+
+.visi-misi p {
+  color: #555;
+}
+
+/* ---------------------------------------------------------------------------------------------------------------------------- */
+
+/* =======================
+   BAGIAN LAYANAN
+======================= */
+.layanan-section {
+  background-image: url("img/layanan.jpg"); /* ganti sesuai nama file kamu */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.layanan-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5); /* efek gelap biar teks terbaca */
+  z-index: 0;
+}
+
+.layanan-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.layanan-section h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.layanan-section p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+}
+
+.layanan-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.layanan-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 30px 20px;
+  width: 300px;
+  color: #333;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.layanan-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.layanan-card img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+}
+
+.layanan-card h3 {
+  font-size: 1.4rem;
+  color: #0d6efd;
+  margin-bottom: 10px;
+}
+
+.layanan-card p {
+  font-size: 1rem;
+  color: #444;
+}
+
+/* ---------------------------------------------------------------------------------------------------------------------------- */
+
+/* =======================
+   BAGIAN KONTAK
+======================= */
+.kontak-section {
+  background-image: url("img/background\ kontak.jpg"); /* ganti sesuai file kamu */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+  min-height: 100vh;
+}
+
+.kontak-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* efek gelap agar teks jelas */
+  z-index: 0;
+}
+
+.kontak-section .container {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.kontak-section h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.kontak-section p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+/* FORM KONTAK */
+.kontak-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.kontak-form .form-group input,
+.kontak-form .form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  resize: none;
+}
+
+.kontak-form button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.kontak-form button:hover {
+  background-color: #0b5ed7;
+}
+
+/* INFO KONTAK */
+.kontak-info {
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.8);
+  color: #333;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.kontak-info h3 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.kontak-info p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+/* ===== From saravanan.css ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* ==================================
+   BLOG PAGE STYLE
+   ================================== */
+.banner-blog {
+  height: 55vh;
+  background: linear-gradient(rgba(13, 110, 253, 0.6), rgba(13, 110, 253, 0.7)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c")
+      center/cover no-repeat;
+}
+
+/* Kartu blog */
+.blog-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.blog-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.blog-card .card-body {
+  padding: 20px;
+  background-color: #fff;
+}
+
+.blog-card .btn {
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.blog-card .btn:hover {
+  background-color: #ffd700;
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+/* Responsive tweak */
+@media (max-width: 768px) {
+  .banner-blog {
+    height: 40vh;
+    padding: 40px 20px;
+  }
+
+  .banner-blog h1 {
+    font-size: 1.8rem;
+  }
+
+  .banner-blog p {
+    font-size: 1rem;
+  }
+}
+
+/* Banner untuk artikel */
+.banner-article {
+  height: 45vh;
+  background: linear-gradient(rgba(13, 110, 253, 0.6), rgba(13, 110, 253, 0.7)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f")
+      center/cover no-repeat;
+}
+
+/* Konten artikel */
+.content-article p {
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.content-article h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.footer {
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* ===== From victoria.css ===== */
+/* body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f9fafc;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+} */
+
+.container .text-light {
+  max-width: 1100px;
+}
+
+.navbar {
+  background-color: #0d6efd !important;
+  transition: 0.3s;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  color: #ffffff !important;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffeb3b !important;
+  transform: scale(1.1);
+}
+
+.banner {
+  background: linear-gradient(90deg, #0d6efdcc, #6610f2cc),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e")
+      center/cover no-repeat;
+  color: white;
+  padding: 8rem 0;
+  text-align: center;
+  margin-top: 0 !important;
+}
+
+.banner h1,
+.banner h3,
+.banner h4 {
+  font-weight: 700;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-img,
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  background-color: #fff;
+}
+
+footer {
+  background: #f8f9fa;
+  color: #333;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+.galeri-section {
+  background-color: #ffffff;
+  padding: 80px 0;
+}
+
+.galeri-section h2 {
+  color: #0d6efd;
+  font-weight: 700;
+}
+
+ul.list-unstyled li {
+  background-color: #eaf2ff;
+  margin: 5px 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.video-section {
+  background: #f8f9fa;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.video-section h2 {
+  font-size: 2.5rem;
+  color: #0d6efd;
+  margin-bottom: 20px;
+}
+
+.ratio iframe {
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+  transition: 0.3s;
+}
+
+.ratio iframe:hover {
+  transform: scale(1.03);
+}
+
+.event-section {
+  background-color: #ffffff;
+  padding: 80px 0;
+}
+
+.event-section h2 {
+  color: #0d6efd;
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.event-table {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.event-table thead {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.event-table tbody tr:hover {
+  background-color: #eaf1ff;
+  cursor: pointer;
+}
+
+.news-section {
+  background-color: #f9fafc;
+  padding: 80px 0;
+}
+
+.news-section h2 {
+  color: #0d6efd;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.news-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+  background-color: #fff;
+}
+
+.news-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.news-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.news-card .card-body {
+  padding: 20px;
+  text-align: center;
+}
+
+.news-card h5 {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+.btn-victoria {
+  background-color: #0d6efd;
+  border: none;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-victoria:hover {
+  background-color: #084298;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .banner {
+    padding: 30% 5%;
+  }
+
+  .card-img,
+  .card-img-top {
+    height: 160px;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .ratio iframe {
+    height: 250px;
+  }
+}
+/* ===== From angelica.css ===== */
+/* Profil */
+
+.mission-box {
+  background: #fff;
+  border-radius: 1.5rem;
+  transition: 0.3s ease;
+}
+
+.mission-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-utama {
+  background-color: #0d6efd;
+  height: 60px;
+  z-index: 1030;
+}
+
+.navbar-sekunder {
+  background-color: #0b5ed7;
+  top: 60px; /* posisi tepat di bawah navbar utama */
+  height: 50px;
+  z-index: 1029;
+}
+
+.img-sejarah {
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 20px;
+  background-color: #fff;
+  padding: 25px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+.img-sejarah:hover {
+  transform: scale(1.05);
+}
+
+/* TEAM */
+
+.anggota-section {
+  background: url("img/background-anggotajpg.jpg") center/cover no-repeat;
+  position: relative;
+  padding: 80px 20px;
+}
+
+.anggota-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}
+
+.anggota-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.anggota-section h2 {
+  color: #fff;
+  font-weight: bold;
+}
+
+.team-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.member-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  background: #fff;
+  cursor: pointer;
+  height: 320px;
+}
+
+.member-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.4s ease;
+}
+
+.member-card:hover img {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  opacity: 0;
+  transition: 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  text-align: center;
+}
+
+.member-card:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h5 {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.overlay p {
+  font-style: italic;
+  font-size: 0.95rem;
+  margin: 5px 0;
+}
+
+.overlay small {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* LOWONGAN */
+
+.card-job {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card-job .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.join-us {
+  color: #fff;
+  text-align: center;
+  padding: 80px 0;
+  position: relative;
+}
+
+.join-us .overlay {
+  display: none;
+}
+
+.join-us img {
+  width: 250%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.join-us2 {
+  background-color: #0d6dfde8;
+  color: #fff;
+  text-align: center;
+  padding: 80px 0;
+  position: relative;
+}
+
+.join-us2 .overlay {
+  display: none;
+}
+
+/* MITRA */
+
+.logo-box {
+  background: #fff;
+  border-radius: 16px;
+  transition: all 0.35s ease;
+  padding: 10px;
+}
+
+.logo-box img {
+  width: 350px;
+  max-height: 350px;
+  object-fit: contain;
+  transition: 0.3s ease;
+}
+
+.logo-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.logo-box:hover img {
+  transform: scale(1.05);
+}
+
+.logo-box img[alt="Universitas Mikroskil"] {
+  filter: drop-shadow(0 0 8px rgba(32, 92, 189, 0.4));
+}
+
+.logo-box img[alt="BLACKPINK World Tour"] {
+  filter: drop-shadow(0 0 10px rgba(255, 105, 180, 0.6));
+}
+
+.logo-box img[alt="Tokopedia"] {
+  filter: drop-shadow(0 0 8px rgba(3, 172, 14, 0.6));
+}
+
+.logo-box img[alt="TechFest Indonesia"] {
+  filter: drop-shadow(0 0 8px rgba(0, 191, 255, 0.5));
+}
+
+.testimoni-section {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(rgba(13, 110, 253, 0.6), rgba(13, 110, 253, 0.7))
+    center/cover no-repeat;
+}
+
+.testimoni-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.testimoni-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.testimoni-section .blockquote-footer {
+  background: transparent;
+  color: #fff;
+}
+
+blockquote {
+  font-style: italic;
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.dropdown-menu {
+  border-radius: 10px;
+  background-color: rgb(5, 95, 206);
+  padding: 10px 0;
+  min-width: 200px;
+  border: none;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  margin-top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.dropdown-item {
+  color: #0d6efd;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  padding: 10px 20px;
+}
+
+.dropdown-item:hover {
+  background-color: #ffffff;
+  color: #0a58ca;
+  transform: translateX(4px);
+  border-radius: 8px;
+}
+
+.dropdown-toggle::after {
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+/* ===== From frendy.css ===== */
+/* body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+} */
+
+/* Navbar */
+.navbar {
+  background: #111;
+  padding: 10px 0;
+  /* text-align: center;
+  width: 100%;
+  height: 108px; */
+}
+
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px;
+  /* margin-top: 30px; */
+}
+.navbar li {
+  display: inline-block;
+  margin: 0 15px;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.navbar a.active,
+.navbar a:hover {
+  color: #a1c4ff;
+}
+
+/* Navbar */
+.custom-navbar {
+  background: linear-gradient(150deg, #0d6efd, #0056b3); /* gradasi biru */
+  padding: 30px 0;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek saat scroll */
+.custom-navbar.scrolled {
+  background: #0d6efd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Link style */
+.navbar .nav-link {
+  color: #f8f9fa !important;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Efek hover underline halus */
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #fff;
+  transition: width 0.3s;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar .nav-link.active::after {
+  width: 100%;
+}
+
+/* Tombol “Kontak” */
+.navbar .btn {
+  font-size: 15px;
+  border: none;
+  transition: 0.3s;
+}
+
+.navbar .btn:hover {
+  background-color: #ffffffcc;
+}
+
+/* Spasi antar menu */
+.navbar-nav {
+  gap: 15px;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  color: white;
+  padding: 60px 20px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-tim {
+  min-height: 60vh;
+  background: linear-gradient(rgba(13, 110, 253, 0.6), rgba(13, 110, 253, 0.8)),
+    url("img/team-banner.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* Produk cards */
+.produk-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px;
+}
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 250px;
+  text-align: center;
+  padding: 15px;
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 150px;
+  object-fit: cover;
+}
+.card h3 {
+  margin: 10px 0;
+}
+.btn {
+  background: #8aa8ff;
+  color: #fff;
+  padding: 8px 15px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.btn:hover {
+  background: #5875d8;
+}
+
+/* Harga */
+.harga-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+.harga-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.btn-back {
+  color: #fff;
+  background: #333;
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.btn-back:hover {
+  background: #555;
+}
+
+/* Testimoni */
+.testimoni-container {
+  padding: 30px;
+  text-align: center;
+}
+.testimoni-form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.testimoni-form input,
+.testimoni-form select,
+.testimoni-form textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.testimoni-box {
+  border: 1px solid #ccc;
+  margin: 10px auto;
+  width: 400px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  text-align: left;
+}
+
+/* FAQ */
+.faq-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+}
+details {
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+details summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* ===== Crashtix Base Addon ===== */
+body {
+  padding-top: 80px;
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+.custom-navbar {
+  background: linear-gradient(150deg, #0d6efd, #0056b3);
+}
+footer {
+  background: #0d6efd;
+  color: #fff;
+}
+/* Remove duplicate margins from old pages */
+.mt-0 {
+  margin-top: 0 !important;
+}

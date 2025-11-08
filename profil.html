@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Profil - Crashtix</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ✅ NAVBAR UTAMA -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top custom-navbar"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-4 text-uppercase" href="index.html"
+          >Crashtix</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+          <ul class="navbar-nav align-items-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="layanan.html">Layanan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="produk.html">Produk</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="galeri.html">Galeri</a>
+            </li>
+
+            <!-- ✅ Dropdown Profil -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle active"
+                href="#"
+                id="profilDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Profil
+              </a>
+              <ul
+                class="dropdown-menu shadow border-0"
+                aria-labelledby="profilDropdown"
+              >
+                <li>
+                  <a class="dropdown-item" href="profil.html">Tentang Kami</a>
+                </li>
+                <li><a class="dropdown-item" href="tim.html">Tim</a></li>
+                <li>
+                  <a class="dropdown-item" href="lowongan.html">Lowongan</a>
+                </li>
+                <li><a class="dropdown-item" href="mitra.html">Mitra</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a
+                href="kontak.html"
+                class="btn btn-light text-primary fw-semibold px-3 py-1 rounded-pill"
+                >Kontak</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ✅ NAVBAR SEKUNDER -->
+    <!-- <nav class="navbar navbar-expand-lg navbar-dark navbar-sekunder mt-5 pt-4">
+      <div class="container justify-content-center">
+        <ul class="navbar-nav gap-4">
+          <li class="nav-item"><a class="nav-link" href="tim.html">Tim</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="lowongan.html">Lowongan</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="mitra.html">Mitra</a>
+          </li>
+        </ul>
+      </div>
+    </nav> -->
+
+    <!-- ✅ KONTEN UTAMA -->
+    <main>
+      <section class="hero-section text-center text-white py-5">
+        <div class="container position-relative">
+          <h1 class="fw-bold">Profil Perusahaan</h1>
+          <p class="lead">Menjelajahi perjalanan, visi, dan misi Crashtix.</p>
+        </div>
+      </section>
+
+      <section class="container py-5 sejarah">
+        <div class="row align-items-center justify-content-center">
+          <div class="col-md-5 text-center mb-4 mb-md-0">
+            <img
+              src="img/logojpg.jpg"
+              alt="Sejarah Crashtix"
+              class="rounded-4 shadow img-sejarah"
+            />
+          </div>
+          <div class="col-md-7">
+            <h2 class="fw-bold mb-3 text-primary">Sejarah Kami</h2>
+            <p class="text-muted">
+              Berdiri sejak tahun <strong>2020</strong>, Crashtix hadir sebagai
+              mitra digital yang membantu bisnis bertransformasi menuju era
+              teknologi modern.
+            </p>
+            <p class="text-muted">
+              Kami menawarkan layanan pengembangan sistem IT, desain kreatif,
+              serta konsultasi strategi bisnis berbasis data. Dengan pendekatan
+              kolaboratif, kami membantu klien dari berbagai industri untuk
+              mengoptimalkan efisiensi kerja, memperkuat citra merek, dan
+              menciptakan solusi digital yang berdampak nyata.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-light py-5 text-center">
+        <div class="container">
+          <h2 class="fw-bold text-primary mb-4">Visi & Misi Crashtix</h2>
+          <div class="row justify-content-center">
+            <div class="col-md-5 mb-4">
+              <h5 class="fw-bold text-primary">Visi Kami</h5>
+              <p class="text-muted">
+                Menjadi mitra terpercaya dalam transformasi digital bagi
+                perusahaan di Indonesia dan Asia Tenggara.
+              </p>
+            </div>
+            <div class="col-md-5">
+              <h5 class="fw-bold text-primary">Misi Kami</h5>
+              <ul
+                class="text-muted text-start mx-auto"
+                style="max-width: 400px"
+              >
+                <li>
+                  Mengembangkan solusi IT dan desain berfokus pada kebutuhan
+                  pengguna.
+                </li>
+                <li>Memberikan konsultasi bisnis strategis berbasis data.</li>
+                <li>
+                  Membangun kemitraan berkelanjutan dengan berbagai sektor.
+                </li>
+                <li>
+                  Menjadi wadah bagi talenta muda untuk berinovasi di dunia
+                  digital.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container py-5">
+        <h2 class="fw-bold text-center text-primary mb-5">
+          Nilai & Budaya Kami
+        </h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="mission-box p-4 rounded-4 shadow-sm h-100 text-center">
+              <h5 class="fw-bold text-success mb-2">Inovasi</h5>
+              <p class="text-muted mb-0">
+                Kami selalu mencari cara baru untuk memecahkan masalah dan
+                memberikan hasil terbaik.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="mission-box p-4 rounded-4 shadow-sm h-100 text-center">
+              <h5 class="fw-bold text-primary mb-2">Kolaborasi</h5>
+              <p class="text-muted mb-0">
+                Kami percaya kesuksesan lahir dari kerja sama yang solid antar
+                tim dan mitra bisnis.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="mission-box p-4 rounded-4 shadow-sm h-100 text-center">
+              <h5 class="fw-bold text-danger mb-2">Integritas</h5>
+              <p class="text-muted mb-0">
+                Kami menjunjung tinggi kejujuran dan tanggung jawab dalam setiap
+                proyek kami.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ✅ FOOTER -->
+    <footer class="text-center py-4 bg-primary text-white mt-auto w-100">
+      <div class="container-fluid p-0">
+        <small>All Rights Reserved &copy; 2025 Crashtix</small>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
